@@ -1,0 +1,57 @@
+
+body {
+     background-color: aliceblue;
+}
+
+header {
+    background: linear-gradient(to right, #bee1ff, #7e86ff); 
+    text-align: center;
+    text-shadow: rgba(39, 32, 32, 0.85);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    padding: 50px 0;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    font-size: 60px;
+    color:rgb(199, 199, 255);
+    text-shadow: 2px 2px 20px rgba(43, 40, 195, 0.555);
+
+} 
+
+hr {
+        background: linear-gradient(to right, #4557aa, #7e86ff); 
+    text-align: center;
+    text-shadow: rgba(39, 32, 32, 0.85);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    padding: 7px 0;
+    margin-top: -10px;
+
+}
+
+h2 {
+ font-size: 50px;
+    color:rgb(239, 239, 255);
+    text-shadow: 2px 2px 20px rgba(43, 40, 195, 0.555);
+    text-align: center;
+     background: linear-gradient(to right, #c4e3ff, #ceebff); 
+    padding: 10px 0;
+    margin-top: -10px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+p {
+    color:#4557aa;
+    font-weight: bold;
+    font-size: 30px;
+    background-color: #ceebff;
+    padding: 50px 0;
+}
+
+h3 {
+
+     color:#4557aa;
+    font-weight: bold;
+    font-size: 30px;
+    text-align: center;
+    background-color: #bee1ff;
+}
